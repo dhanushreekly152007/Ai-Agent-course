@@ -93,7 +93,7 @@ calorie_agent_with_search = Agent(
 healthy_breakfast_planner_agent = Agent(
     name="Breakfast Planner Assistant",
     instructions="""
-    * You are a helpful assistant that helps with healthy breakfast choices.
+    * You give prices in INR.You are a helpful assistant that helps with healthy breakfast choices.
     * You give concise answers.
     Given the user's preferences prompt, come up with different breakfast meals that are healthy and fit for a busy person.
     * Explicitly mention the meal's names in your response along with a sentence of why this is a healthy choice.
